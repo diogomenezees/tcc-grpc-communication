@@ -1,0 +1,13 @@
+"Time","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}"
+2025-09-07 12:06:15,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 12:06:30,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 12:06:45,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 12:07:00,602 kB/s,93.8 kB/s,97.2 kB/s,95.2 kB/s,112 kB/s,95.1 kB/s,724 kB/s,108 kB/s,85.6 kB/s,93.8 kB/s,156 kB/s,84.9 kB/s
+2025-09-07 12:07:15,1.19 MB/s,185 kB/s,191 kB/s,187 kB/s,221 kB/s,187 kB/s,1.43 MB/s,214 kB/s,168 kB/s,185 kB/s,307 kB/s,167 kB/s
+2025-09-07 12:07:30,2.25 MB/s,352 kB/s,363 kB/s,354 kB/s,412 kB/s,354 kB/s,2.70 MB/s,405 kB/s,320 kB/s,350 kB/s,579 kB/s,317 kB/s
+2025-09-07 12:07:45,2.67 MB/s,418 kB/s,431 kB/s,421 kB/s,489 kB/s,421 kB/s,3.22 MB/s,482 kB/s,380 kB/s,417 kB/s,689 kB/s,377 kB/s
+2025-09-07 12:08:00,2.55 MB/s,398 kB/s,410 kB/s,401 kB/s,463 kB/s,401 kB/s,3.07 MB/s,460 kB/s,362 kB/s,397 kB/s,656 kB/s,359 kB/s
+2025-09-07 12:08:15,1.36 MB/s,213 kB/s,220 kB/s,215 kB/s,246 kB/s,215 kB/s,1.65 MB/s,246 kB/s,194 kB/s,213 kB/s,350 kB/s,192 kB/s
+2025-09-07 12:08:30,904 kB/s,140 kB/s,145 kB/s,142 kB/s,163 kB/s,142 kB/s,1.09 MB/s,163 kB/s,128 kB/s,141 kB/s,232 kB/s,127 kB/s
+2025-09-07 12:08:45,845 B/s,138 B/s,116 B/s,124 B/s,145 B/s,203 B/s,785 B/s,138 B/s,116 B/s,124 B/s,145 B/s,203 B/s
+2025-09-07 12:09:00,972 B/s,185 B/s,156 B/s,166 B/s,194 B/s,271 B/s,972 B/s,185 B/s,156 B/s,166 B/s,194 B/s,271 B/s

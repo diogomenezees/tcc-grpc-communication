@@ -1,0 +1,13 @@
+"Time","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}"
+2025-09-07 11:41:30,11.9 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,11.9 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:41:45,8.72 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,8.72 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:42:00,15.8 kB/s,2.69 kB/s,2.74 kB/s,1.36 kB/s,3.40 kB/s,2.71 kB/s,19.7 kB/s,2.73 kB/s,2.08 kB/s,1.19 kB/s,4.03 kB/s,2.04 kB/s
+2025-09-07 11:42:15,214 kB/s,34.8 kB/s,34.0 kB/s,32.8 kB/s,39.2 kB/s,32.7 kB/s,263 kB/s,38.1 kB/s,28.6 kB/s,30.9 kB/s,51.4 kB/s,28.0 kB/s
+2025-09-07 11:42:30,1.03 MB/s,166 kB/s,170 kB/s,159 kB/s,198 kB/s,166 kB/s,1.26 MB/s,186 kB/s,147 kB/s,153 kB/s,266 kB/s,145 kB/s
+2025-09-07 11:42:45,1.47 MB/s,235 kB/s,243 kB/s,229 kB/s,280 kB/s,237 kB/s,1.79 MB/s,264 kB/s,210 kB/s,221 kB/s,379 kB/s,208 kB/s
+2025-09-07 11:43:00,2.22 MB/s,352 kB/s,363 kB/s,356 kB/s,418 kB/s,355 kB/s,2.69 MB/s,398 kB/s,315 kB/s,345 kB/s,572 kB/s,313 kB/s
+2025-09-07 11:43:15,1.79 MB/s,283 kB/s,292 kB/s,294 kB/s,336 kB/s,285 kB/s,2.17 MB/s,323 kB/s,255 kB/s,288 kB/s,463 kB/s,253 kB/s
+2025-09-07 11:43:30,1.28 MB/s,202 kB/s,209 kB/s,212 kB/s,239 kB/s,204 kB/s,1.55 MB/s,231 kB/s,182 kB/s,208 kB/s,331 kB/s,181 kB/s
+2025-09-07 11:43:45,277 kB/s,44.2 kB/s,45.0 kB/s,53.2 kB/s,52.1 kB/s,44.2 kB/s,336 kB/s,50.1 kB/s,39.3 kB/s,52.3 kB/s,72.1 kB/s,39.4 kB/s
+2025-09-07 11:44:00,975 B/s,308 B/s,96.8 B/s,135 B/s,116 B/s,308 B/s,975 B/s,308 B/s,96.8 B/s,135 B/s,116 B/s,308 B/s
+2025-09-07 11:44:15,741 B/s,233 B/s,74.3 B/s,103 B/s,88.7 B/s,233 B/s,741 B/s,233 B/s,74.3 B/s,103 B/s,88.7 B/s,233 B/s

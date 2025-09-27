@@ -1,0 +1,15 @@
+"Time","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}","{container_name=""bff-msgpack-api""}","{container_name=""brands-msgpack-api""}","{container_name=""categories-msgpack-api""}","{container_name=""images-msgpack-api""}","{container_name=""products-msgpack-api""}","{container_name=""sellers-msgpack-api""}"
+2025-09-07 11:57:45,10.3 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,10.3 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:58:00,11.1 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,11.1 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:58:15,10.3 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,10.3 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:58:30,11.1 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s,11.1 B/s,0 B/s,0 B/s,0 B/s,0 B/s,0 B/s
+2025-09-07 11:58:45,313 kB/s,48.7 kB/s,50.9 kB/s,49.9 kB/s,57.6 kB/s,48.9 kB/s,376 kB/s,56.3 kB/s,44.8 kB/s,49.2 kB/s,80.7 kB/s,44.0 kB/s
+2025-09-07 11:59:00,1.32 MB/s,206 kB/s,214 kB/s,210 kB/s,243 kB/s,208 kB/s,1.59 MB/s,238 kB/s,188 kB/s,207 kB/s,341 kB/s,186 kB/s
+2025-09-07 11:59:15,1.74 MB/s,272 kB/s,282 kB/s,275 kB/s,319 kB/s,273 kB/s,2.10 MB/s,313 kB/s,248 kB/s,272 kB/s,449 kB/s,244 kB/s
+2025-09-07 11:59:30,2.63 MB/s,410 kB/s,426 kB/s,416 kB/s,478 kB/s,413 kB/s,3.17 MB/s,473 kB/s,374 kB/s,410 kB/s,676 kB/s,369 kB/s
+2025-09-07 11:59:45,1.92 MB/s,300 kB/s,311 kB/s,312 kB/s,348 kB/s,301 kB/s,2.32 MB/s,346 kB/s,273 kB/s,307 kB/s,493 kB/s,269 kB/s
+2025-09-07 12:00:00,1.53 MB/s,239 kB/s,249 kB/s,242 kB/s,276 kB/s,240 kB/s,1.85 MB/s,276 kB/s,218 kB/s,239 kB/s,393 kB/s,215 kB/s
+2025-09-07 12:00:15,632 kB/s,97.9 kB/s,102 kB/s,107 kB/s,113 kB/s,99.0 kB/s,762 kB/s,114 kB/s,90.1 kB/s,105 kB/s,162 kB/s,88.8 kB/s
+2025-09-07 12:00:30,226 kB/s,35.1 kB/s,36.7 kB/s,36.2 kB/s,41.2 kB/s,35.1 kB/s,273 kB/s,40.8 kB/s,32.3 kB/s,35.6 kB/s,58.3 kB/s,31.6 kB/s
+2025-09-07 12:00:45,945 B/s,144 B/s,243 B/s,164 B/s,173 B/s,206 B/s,945 B/s,144 B/s,243 B/s,164 B/s,173 B/s,206 B/s
+2025-09-07 12:01:00,972 B/s,166 B/s,252 B/s,166 B/s,176 B/s,214 B/s,972 B/s,166 B/s,252 B/s,166 B/s,176 B/s,214 B/s
